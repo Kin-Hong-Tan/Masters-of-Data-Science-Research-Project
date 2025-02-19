@@ -7,7 +7,7 @@ This repository contains the official code and documentation for the research pr
 1. [Datasets](#Datasets)
 2. [Code and Results](#Code-and-Results)
 3. [Performance Analysis Results](#Performance-Analysis-Results)
-4. [Reference/Citation](#Reference)
+4. [Reference Paper](#Reference-Paper)
 
 ## Datasets
 The `datasets` directory includes pre-processed datasets (test) used in the analysis. Detailed information can be found [here](datasets).
