@@ -10,7 +10,7 @@ This repository contains the official code and documentation for the research pr
 4. [Reference/Citation](#Reference)
 
 ## Datasets
-The `datasets` directory includes datasets used in the analysis. Detailed information about data sources and preprocessing steps can be found [here](datasets).
+The `datasets` directory includes pre-processed datasets (test) used in the analysis. Detailed information can be found [here](datasets).
 
 ## Code and Results
 The `code and results` directory contains scripts for data preprocessing, model training, Model predictions, and visualization.Visit these links for details:
