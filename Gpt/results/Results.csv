@@ -1,0 +1,11 @@
+dataset_name,task,test_accuracy,f_score,precision,recall
+dotsa/clothing_test_gpt,ATSA,0.83,0.81,0.81,0.83
+dotsa/book_test_gpt,ATSA,0.8,0.79,0.79,0.8
+dotsa/hotel_test_gpt,ATSA,0.93,0.93,0.93,0.93
+dotsa/restaurant_test_gpt,ATSA,0.87,0.86,0.85,0.87
+MAMS/acsa_test_gpt,ACSA,0.51,0.47,0.53,0.51
+MAMS/atsa_test_gpt,ATSA,0.51,0.44,0.56,0.51
+YASO/tsa-md_val_gpt,ATSA,0.96,0.97,0.98,0.96
+SemEval2016/laptop_test_category_gpt,ACSA,0.84,0.85,0.86,0.84
+SemEval2016/restaurant_test_term_gpt,ATSA,0.82,0.87,0.9,0.85
+SemEval2016/restaurants_test_category_gpt,ACSA,0.88,0.89,0.9,0.88
