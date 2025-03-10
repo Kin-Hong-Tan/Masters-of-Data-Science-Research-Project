@@ -15,10 +15,11 @@ The `datasets` directory includes pre-processed datasets (test) used in the anal
 ## Code and Results
 The `code and results` directory contains scripts for data preprocessing, model training, Model predictions, and visualization.Visit these links for details:
 
-- [LLM_codes](Codes%20and%20results_LLM)
+- [Gemini_Codes & Results](Gemini)
+- [ChatGPT_Codes & Results](Gpt)
 
 ## Performance Analysis Results
-Explore the `Performance Analysis Results` directory for key metrics, graphs, and visualizations obtained from the analysis. More details on the performance analysis can be found [here](Results%and%performance%analysis).
+Explore the `Performance Analysis Results` directory for key metrics, graphs, and visualizations obtained from the analysis. More details on the performance analysis can be found [here](Evaluation).
 
 ## Reference Paper
 Mughal, Nimra, et al. "Comparative Analysis of Deep Natural Networks and Large Language Models for Aspect-Based Sentiment Analysis." IEEE Access (2024).
