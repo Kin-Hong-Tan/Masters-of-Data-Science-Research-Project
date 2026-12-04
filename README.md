@@ -1,28 +1,38 @@
-# Comparative-Analysis-for-Aspect-Based-Sentiment-Analysis-ABSA
+# Aspect-Based Sentiment Analysis (ABSA)
+
+Master's in Data Science research — Universiti Malaya
 
 ## Overview
-This repository contains the official code and documentation for the research project titled "Comparative Analysis of Large Language Models (LLMs) and Traditional Models for Aspect-Based Sentiment Analysis (ABSA)." The study evaluates and contrasts the performance of LLMs like GPT-4o-mini, Gemini 1.5 Flash 8B and Gemini 1.0 Pro with traditional models like LSTM and DeBERTa in the context of ABSA. It aims to provide insights into the effectiveness of different model architectures in analyzing sentiment at a more granular aspect-based level.
 
-## Table of Contents
-1. [Datasets](#Datasets)
-2. [Code and Results](#Code-and-Results)
-3. [Performance Analysis Results](#Performance-Analysis-Results)
-4. [Reference Paper](#Reference-Paper)
+A comparative study of large language models and traditional approaches to aspect-based sentiment analysis, examining how sentiment classification performs across benchmark datasets and domains. The academic report documents the research methodology and comparisons; this repository contains the available GPT and Gemini inference notebooks, recorded results and evaluation notebooks.
 
-## Datasets
-The `datasets` directory includes pre-processed datasets (test) used in the analysis. Detailed information can be found [here](datasets).
+## Repository guide
 
-## Code and Results
-The `code and results` directory contains scripts for data preprocessing, model training, Model predictions, and visualization.Visit these links for details:
+| Component | Contents |
+| --- | --- |
+| [Research report](Report/) | Original academic report |
+| [GPT notebooks](Gpt/ipynb/) | Prompt development and benchmark inference |
+| [Gemini notebooks](Gemini/ipynb/) | Benchmark inference using Gemini models |
+| [GPT results](Gpt/results/) | Predictions, classification reports and plots |
+| [Gemini results](Gemini/results/) | Predictions, classification reports and plots |
+| [Evaluation notebooks](Evaluation/) | Analysis of sentiment classification performance |
+| [Dataset directory](datasets/) | Processed benchmark inputs |
 
-- [Gemini - Codes & Results](Gemini)
-- [ChatGPT - Codes & Results](Gpt)
+## Evaluation approach
 
-## Performance Analysis Results
-Explore the `Performance Analysis Results` directory for key metrics, graphs, and visualizations obtained from the analysis. More details on the performance analysis can be found [here](Evaluation).
+The recorded results include accuracy, F-score, precision and recall for aspect-term and aspect-category sentiment classification tasks. Review the dataset-specific results rather than treating scores from different datasets as directly comparable.
 
-## Reference Paper
-Mughal, Nimra, et al. "Comparative Analysis of Deep Natural Networks and Large Language Models for Aspect-Based Sentiment Analysis." IEEE Access (2024).
-DOI/Link https://doi.org/10.1109/ACCESS.2024.3386969
+- [GPT summary results](Gpt/results/Results.csv)
+- [Gemini summary results](Gemini/results/Results.csv)
 
----
+The repository preserves the original experiments. Model identifiers reflect the versions used at the time of the study; this is not a benchmark of current model releases.
+
+## Reproducibility and data use
+
+The notebooks document the original experimental workflows. A pinned dependency environment and a fully automated reproduction pipeline have not yet been established in this repository. Review notebook paths, model availability and API configuration before running. Never commit API credentials. Check the original benchmark dataset licences and redistribution terms before reusing or sharing dataset contents or derived predictions; the repository's code licence does not automatically grant rights to third-party data.
+
+## Reference
+
+Mughal, Nimra, et al. “Comparative Analysis of Deep Natural Networks and Large Language Models for Aspect-Based Sentiment Analysis.” *IEEE Access* (2024). [DOI: 10.1109/ACCESS.2024.3386969](https://doi.org/10.1109/ACCESS.2024.3386969)
+
+[Return to analytics portfolio](https://github.com/Kin-Hong-Tan/Personal-Project)
